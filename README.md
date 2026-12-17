@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/ascii-starry-night.svg" width="100%" alt="ASCII art of a purple Starry Night painting" />
+</p>
+
 <!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:bb9af7,100:f7768e&height=170&section=header&text=Saikat%20Bera&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Web%20Developer%20%C2%B7%20AI%20%C2%B7%20Web3%20Explorer&descAlignY=57&descSize=17&animation=fadeIn" width="100%" alt="Saikat Bera" />
@@ -31,10 +35,6 @@
 </p>
 
 ---
-
-<p align="center">
-  <img src="./assets/ascii-starry-night.svg" width="100%" alt="ASCII art of a purple Starry Night painting" />
-</p>
 
 ## About Me
 
