@@ -1,11 +1,7 @@
 <!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:bb9af7,100:f7768e&height=170&section=header&text=Saikat%20Bera&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Web%20Developer%20%C2%B7%20AI%20%C2%B7%20Web3%20Explorer&descAlignY=57&descSize=17&animation=fadeIn" width="100%" alt="Saikat Bera" />
-</p>
-
-<p align="center">
   <a href="https://kirann.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Turning+ideas+into+real+web+products;Building+the+web%2C+exploring+AI+%26+Web3;Code+%E2%86%92+Design+%E2%86%92+Product+%E2%86%92+Repeat" alt="Typing SVG" />
+    <img src="./assets/banner.png" width="100%" alt="Hello world, I'm Saikat Bera — Full-Stack · AI · Web3 — kirann.vercel.app" />
   </a>
 </p>
 
